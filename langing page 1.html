@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدليل الشامل لتسويق المنتجات الرقمية | من الفكرة إلى الربح</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #4A90E2; /* لون أزرق جذاب */
+            --secondary-color: #50E3C2; /* لون أخضر مائي */
+            --dark-color: #2c3e50;
+            --light-color: #f8f9fa;
+            --text-color: #34495e;
+            --white-color: #ffffff;
+            --radius: 12px;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            direction: rtl;
+            text-align: right;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), #2968a8);
+            color: var(--white-color);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-content {
+                flex-direction: row-reverse;
+                text-align: right;
+            }
+        }
+        
+        .hero-text {
+            flex: 1;
+            animation: fadeInRight 1s ease-in-out;
+        }
+        
+        .hero-text h1 {
+            font-size: 2.8em;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .hero-text p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeInLeft 1s ease-in-out;
+        }
+		
+        /* --- تم تعديل هذا الجزء ليعرض الصورة --- */
+        .book-mockup {
+            width: 300px;
+            height: 450px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transform: perspective(1000px) rotateY(-15deg);
+            transition: transform 0.3s ease;
+        }
+
+        .book-mockup img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: inherit; /* ليتوافق مع انحناء الحاوية */
+        }
+        
+        .book-mockup:hover{
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        .cta-button {
+            background: var(--secondary-color);
+            color: var(--dark-color);
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.2em;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(80, 227, 194, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(80, 227, 194, 0.6);
+        }
+
+        /* --- Sections --- */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            font-weight: 800;
+            color: var(--dark-color);
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        /* --- What you'll learn Section --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: var(--white-color);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-right: 5px solid var(--primary-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-card i {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+        
+        /* --- Testimonials Section --- */
+        .testimonials {
+            background-color: var(--white-color);
+        }
+
+        .testimonial-card {
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: var(--radius);
+            border: 1px solid #e0e0e0;
+        }
+        
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-weight: 700;
+            margin: 0;
+        }
+        .author-info span {
+            color: #777;
+        }
+
+        /* --- Payment Section --- */
+        #payment-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .payment-box {
+            background: var(--white-color);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .price-tag {
+            text-align: center;
+            font-size: 3em;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+        .price-tag span {
+            font-size: 0.5em;
+            font-weight: 500;
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .payment-methods {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .payment-method {
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: var(--radius);
+        }
+
+        .payment-method h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: var(--dark-color);
+        }
+        .payment-method i {
+            color: var(--primary-color);
+        }
+
+        .payment-details p {
+            margin-bottom: 10px;
+        }
+
+        .payment-details strong {
+            display: block;
+            margin-top: 5px;
+            font-size: 1.2em;
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            user-select: all; /* Makes it easy to copy */
+        }
+
+        .payment-instructions {
+            margin-top: 40px;
+            padding: 20px;
+            background: #fffbe6;
+            border: 1px solid #ffe58f;
+            border-radius: var(--radius);
+        }
+
+        .payment-instructions h3 {
+            color: #c47d00;
+            margin-bottom: 15px;
+        }
+
+        .send-proof-btn {
+            display: block;
+            width: 100%;
+            background: #1877F2; /* Facebook blue */
+            color: var(--white-color);
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: 700;
+            border-radius: var(--radius);
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        .send-proof-btn i {
+            margin-left: 10px;
+        }
+        .send-proof-btn:hover {
+            background: #166fe5;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--light-color);
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer p {
+            opacity: 0.8;
+        }
+        
+        /* --- Animations --- */
+        @keyframes fadeInRight {
+            from { opacity: 0; transform: translateX(30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>🚀 الدليل الشامل لتسويق المنتجات الرقمية</h1>
+                    <p>من الفكرة إلى الربح: خارطة طريقك الكاملة والمجربة لإطلاق وتسويق منتجك الرقمي بنجاح، وتحقيق أول 100 ألف دينار جزائري من الأرباح.</p>
+                    <a href="#payment-section" class="cta-button">
+                        <i class="fas fa-shopping-cart"></i> احصل على نسختك الآن
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <!-- ========== تم استبدال العنصر النائب بصورة الكتاب هنا ========== -->
+                    <div class="book-mockup">
+                        <img src="book.png" alt="غلاف كتاب الدليل الشامل لتسويق المنتجات الرقمية">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- WHAT YOU'LL LEARN -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">ماذا ستتعلم داخل هذا الدليل؟</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-bullseye"></i>
+                        <h3>فهم عميلك المثالي</h3>
+                        <p>تحديد جمهورك بدقة متناهية لبناء منتج ورسالة تسويقية لا يمكن مقاومتها.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-gift"></i>
+                        <h3>صياغة عرض لا يقاوم</h3>
+                        <p>تحويل منتجك إلى عرض قيّم يجعل العملاء يتسارعون للشراء دون تردد.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-desktop"></i>
+                        <h3>تصميم صفحة هبوط قاتلة</h3>
+                        <p>إنشاء صفحة بيع احترافية تحول الزوار إلى عملاء يدفعون بكل ثقة.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-magnet"></i>
+                        <h3>استراتيجيات جذب العملاء</h3>
+                        <p>إتقان التسويق المجاني والمدفوع لجلب سيل لا يتوقف من الزوار المهتمين.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>بناء الثقة والمصداقية</h3>
+                        <p>كيف تصبح خبيراً في مجالك وتجعل الناس يثقون بك وبمنتجاتك بشكل أعمى.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>الاحتفاظ بالعملاء وزيادة الأرباح</h3>
+                        <p>تحويل المشترين لمرة واحدة إلى عملاء مخلصين وسفراء لعلامتك التجارية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section testimonials">
+            <div class="container">
+                <h2 class="section-title">آراء من طبقوا استراتيجيات الدليل</h2>
+                <div class="features-grid">
+                    <div class="testimonial-card">
+                        <p>"لم أكن أتخيل أنني سأحقق أول مبيعاتي في الأسبوع الأول! هذا الدليل غيّر نظرتي بالكامل للتسويق. كل خطوة واضحة وعملية. شكراً جزيلاً."</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="صورة عميل">
+                            <div class="author-info">
+                                <h4>أحمد. م</h4>
+                                <span>صانع محتوى</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"كنت ضائعة بين كثرة المعلومات على الإنترنت. هذا الكتاب كان بمثابة المنقذ، لخص كل ما أحتاجه بأسلوب مباشر وسهل. المبيعات تضاعفت 3 مرات."</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="صورة عميلة">
+                            <div class="author-info">
+                                <h4>فاطمة. ز</h4>
+                                <span>صاحبة متجر إلكتروني</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"أفضل استثمار قمت به لمشروعي. قيمة المعلومات الموجودة في هذا الدليل تفوق سعره بمئات المرات. أنصح به بشدة لكل مبتدئ."</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=8" alt="صورة عميل">
+                            <div class="author-info">
+                                <h4>يوسف. ب</h4>
+                                <span>مسوق مستقل</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAYMENT SECTION -->
+        <section class="section" id="payment-section">
+            <div class="container">
+                <h2 class="section-title">احصل على نسختك الآن وابدأ رحلة نجاحك!</h2>
+                <div class="payment-box">
+                    <div class="price-tag">1500 <span>دج</span></div>
+                    <p style="text-align: center; font-size: 1.1em; margin-bottom: 30px;">
+                        استثمار لمرة واحدة مقابل خارطة طريق كاملة لتحقيق أرباح مستمرة.
+                    </p>
+                    
+                    <h3 style="text-align:center; font-size:1.6em; margin-bottom:20px; color: var(--dark-color);">اختر طريقة الدفع المناسبة لك:</h3>
+
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <h3><i class="fas fa-university"></i> الدفع عبر CCP</h3>
+                            <div class="payment-details">
+                                <p>رقم الحساب (CCP):</p>
+                                <strong>0018119629</strong>
+                                <p>المفتاح (Clé):</p>
+                                <strong>22</strong>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <h3><i class="fas fa-mobile-alt"></i> الدفع عبر بريدي موب</h3>
+                             <div class="payment-details">
+                                <p>الريب (RIP):</p>
+                                <strong>0079999900181162922</strong>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="payment-details" style="margin-top:20px; text-align:center;">
+                        <p>اسم صاحب الحساب:</p>
+                        <strong style="font-size:1.3em;">Mekhlouf Abde Laziz</strong>
+                    </div>
+
+                    <div class="payment-instructions">
+                        <h3><i class="fas fa-exclamation-triangle"></i> هام جداً بعد الدفع:</h3>
+                        <p>1. يرجى الاحتفاظ بوصل الدفع أو أخذ لقطة شاشة واضحة لعملية التحويل.</p>
+                        <p>2. اضغط على الزر أدناه وأرسل لنا إثبات الدفع عبر صفحتنا على فيسبوك.</p>
+                        <p>3. سيتم إرسال الكتاب مباشرة إليك بعد تأكيد عملية الدفع.</p>
+                        
+                        <!-- ========== تم تحديث الرابط هنا ========== -->
+                        <a href="https://www.facebook.com/profile.php?id=100064169042479" target="_blank" class="send-proof-btn">
+                            <i class="fab fa-facebook-messenger"></i> أرسل إثبات الدفع الآن
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة © 2024</p>
+            <p>تم تصميم هذه الصفحة لمساعدتك على بدء رحلتك نحو النجاح في عالم المنتجات الرقمية.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
